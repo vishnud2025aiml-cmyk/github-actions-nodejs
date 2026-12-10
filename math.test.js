@@ -1,7 +1,7 @@
 const app=require("./math");
 
 test("chcking the addition function",()=>{
-    expect (app.addition(5,5)).toBe(10);
+    expect (app.addition(5,5)).toBe(1);
 })
 
 test("chcking the subraction function",()=>{
