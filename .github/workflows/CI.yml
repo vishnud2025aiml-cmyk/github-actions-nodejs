@@ -3,6 +3,7 @@ name: Node.js CI
 on:
   push:
     branches: [main, master]
+
   pull_request:
     branches: [main, master]
 
@@ -20,7 +21,7 @@ jobs:
           node-version: 22
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Run Jest tests
         run: npm test
